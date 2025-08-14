@@ -1,0 +1,20 @@
+server:
+  port: 8080
+
+spring:
+  r2dbc:
+    url: r2dbc:mysql://localhost:3306/reactive_db?createDatabaseIfNotExist=true
+    username: root
+    password: tu_password_mysql
+    properties:
+      sslMode: DISABLED
+
+  logging:
+    level:
+      org.springframework.r2dbc: DEBUG
+      io.r2dbc.mysql: DEBUG
+
+logging:
+  level:
+    reactiveapi.apit: DEBUG
+    org.springframework.data.r2dbc: DEBUG
